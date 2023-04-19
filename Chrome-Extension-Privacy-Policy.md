@@ -10,3 +10,7 @@ This page is included as required by the Chrome Web Store, and details exactly w
 ### Usage of private data
 
 * Udemy-enhancer does not use any personal data at all.
+
+### Usage of Chrome API
+
+* All host permissions and content script settings are for the extension feature, it will not shared to any others.
